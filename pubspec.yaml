@@ -1,0 +1,77 @@
+name: end_projects
+description: مسابقة الضغطة الأولى - تطبيق مسابقات تفاعلي مع لوحة تحكم وواجهة لاعبين.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  android_alarm_manager_plus: ^2.1.0
+
+  # البلوتوث للاتصال بالأجهزة المدمجة
+  flutter_blue_plus: ^1.10.1
+
+  # للاتصال بالإنترنت و API
+  http: ^0.13.5
+  dio: ^5.3.0
+  socket_io_client: ^2.0.0
+
+  # لإدارة الحالة
+  provider: ^6.0.0
+  get: ^4.6.5
+
+  # للتخزين المحلي
+  shared_preferences: ^2.2.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # لمعالجة البيانات
+  intl: ^0.18.0  # تنسيق التواريخ والأرقام
+  # ملاحظة: dart:convert مكتبة مدمجة في Dart ولا تضاف هنا
+
+  # للاتصال بـ MQTT (للتحكم في IoT)
+  mqtt_client: ^9.6.3
+
+  # للخرائط والموقع (إذا كان التطبيق يحتاج GPS)
+  geolocator: ^10.0.0
+
+  # للرسوم البيانية وعرض البيانات
+  fl_chart: ^0.62.0
+  syncfusion_flutter_charts: ^22.1.40
+
+  # لتحديثات الوقت الفعلي
+  flutter_local_notifications: ^14.0.0
+
+  # للتصميم والواجهة
+  google_fonts: ^4.0.3
+  animate_do: ^3.0.2
+  lottie: ^2.7.0
+
+  # للتعامل مع الملفات
+  path_provider: ^2.0.15
+  file_picker: ^6.1.1
+
+  # للأمان
+  encrypt: ^5.0.1
+
+  # للاختبار والتطوير
+  flutter_dotenv: ^5.1.0
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  # لإذونات Android
+  assets:
+    - assets/
